@@ -1,0 +1,4 @@
+Plain text import
+
+Each blank-line separated block becomes a paragraph.
+Single line breaks are kept.
