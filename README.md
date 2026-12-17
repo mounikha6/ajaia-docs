@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor: create and edit rich-text documents, import files, and share documents with other users as viewer or editor.
 
-**Live app:** LIVE_URL_HERE
+**Live app:** https://ajaia-docs-3rjq.onrender.com
 **Demo accounts** (password for all: `password123`):
 
 | Email | Notes |

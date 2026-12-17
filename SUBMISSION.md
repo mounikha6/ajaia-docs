@@ -1,8 +1,8 @@
 # Submission: Full Stack Product Engineer assignment
 
 **Candidate:** Mounikha Naarrayen Chakravarthula
-**Live app:** LIVE_URL_HERE
-**Walkthrough video:** VIDEO_URL_HERE (also in `VIDEO_URL.txt`)
+**Live app:** https://ajaia-docs-3rjq.onrender.com
+**Walkthrough video:** https://www.loom.com/share/44ee0b571bb04323948bf365ff84fe1b (also in `VIDEO_URL.txt`)
 
 ## Test accounts
 
